@@ -14,6 +14,7 @@ RUN apk add py3-regex py3-pynacl py3-ruamel.yaml && pip install \
       mkdocs-add-number-plugin \
       mkdocs-autolinks-plugin \
       mkdocs-autorefs \
+      mkdocs-awesome-nav \
       mkdocs-awesome-pages-plugin \
       mkdocs-categories-plugin \
       mkdocs-codeinclude-plugin \
